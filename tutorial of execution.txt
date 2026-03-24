@@ -1,0 +1,11 @@
+open cmd 
+
+then write -> P:
+
+then copy the path lets say  (P:\ai and ml project himanshu\AI_Bunk_Prediction_Project)
+
+then write ->  cd "here u will paste the path" ( example ---  cd "P:\ai and ml project himanshu\AI_Bunk_Prediction_Project" )
+
+after that acess the readme file find a command like this ---   streamlit run app.py  
+                      or 
+ if it showing error then -----python -m streamlit run app.py
